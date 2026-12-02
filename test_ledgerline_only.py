@@ -16,7 +16,7 @@ TOOLS_FOR_PEOPLE = {"probe_live.py", "doctor.py"}  # run by a person, never by t
 
 DRIVERS = {"oracledb", "cx_Oracle"}
 OPENERS = {"connect", "connect_async", "create_pool", "create_pool_async"}
-SKIP_DIRS = {"sandbox", "builds", "node_modules", "widget", "__pycache__"}  # as pyproject.toml: the labs are not the product
+SKIP_DIRS = {"sandbox", "offline-labs", "builds", "node_modules", "widget", "__pycache__"}  # as pyproject.toml: the labs are not the product
 
 
 def openings(source):
