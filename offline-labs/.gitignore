@@ -1,0 +1,11 @@
+# what the labs write while they run: never committed
+.ipynb_checkpoints/
+*/data/chats.json
+*/data/chats_clean.csv
+*/data/intent_sample.csv
+*/data/batch_id.txt
+*/data/inbox/
+*/data/rejected/
+lab_simulated_customers/data/profiles.json
+lab_sponsor_report/report-template.md
+lab_sponsor_report/sponsor-report.md

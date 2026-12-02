@@ -3,6 +3,7 @@
 .env.*
 data/*.jsonl
 sandbox/
+offline-labs/
 widget/node_modules
 widget/dist
 .git

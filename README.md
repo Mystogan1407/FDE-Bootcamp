@@ -7,7 +7,8 @@ step by step. Each day of the course starts from a tag, so you can always catch 
 
 Put your Claude API key into `.env` (copy `.env.example`). Never commit `.env`.
 
-New to the course? Start with [For learners](#for-learners) at the end of this file.
+New to the course? Start with [For learners](#for-learners) at the end of this file. No API key? The labs in
+[`offline-labs/`](offline-labs/) run offline in Jupyter.
 
 ## Running it after the handover
 
@@ -120,7 +121,7 @@ The jobs are the same image with another command. IT's cron runs them (`-T`: cro
     5 * * * *  cd /path/to/repo && docker compose run --rm -T jobs python policy_index.py
     30 2 * * * cd /path/to/repo && docker compose run --rm -T jobs python retention.py
 
-Not in the image: `.env`, the tests, the labs (`sandbox/`), `data/*.jsonl`, the dev tools. The embedding model is in the image,
+Not in the image: `.env`, the tests, the labs (`sandbox/`, `offline-labs/`), `data/*.jsonl`, the dev tools. The embedding model is in the image,
 so no start downloads it. A second `up` after a change rebuilds only what changed. The one-time codes of `/verify` and `/erase`
 are written to a file inside the chat container (see `docs/quick-fixes.md`).
 
@@ -193,9 +194,11 @@ and a pull request from a fork gets none: its eval fails at once and a maintaine
 
 ## For learners
 
-This repository has two parts. The root is the product: the support chat for DemoStore that Claude Code builds in the
+This repository has three parts. The root is the product: the support chat for DemoStore that Claude Code builds in the
 build lessons, with a tag for every day. `sandbox/` is your lab folder, where you type the small programs of the labs
-(see `sandbox/README.md`). Both use DemoStore's systems in `sandbox/systems/`.
+(see `sandbox/README.md`). Both use DemoStore's systems in `sandbox/systems/`. `offline-labs/` holds the same labs as
+Jupyter notebooks that need no API key and no Docker: a simulator stands in for Claude and for DemoStore's systems (see
+`offline-labs/README.md`).
 
 ### Setup
 
