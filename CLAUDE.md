@@ -10,5 +10,7 @@ A support chat for DemoStore, an online store for IT hardware. Python 3.12 (Fast
 - A refund is only ever a draft that a person approves.
 - DemoStore's systems run in containers from sandbox/systems/: the Ledgerline copy, the carrier's SFTP server, our
   PostgreSQL, ServiceNow and Confluence. Their addresses are in `.env`. Never start, stop or change them.
+- `offline-labs/` is not the product: notebooks with a simulator, for learners without a key. Never import from it or
+  change it.
 - Ledgerline is read through the read-only account. The only write is a return draft into `LL_RTN_REQ_STG` through
   the writer account. Nothing else writes to Ledgerline.

@@ -1,0 +1,452 @@
+[
+ {
+  "id": "C01",
+  "customer": "maya.ross@example.com",
+  "market": "UK",
+  "profile": {
+   "knows": "You ordered: Aero 14 laptop, order DS-20417. It was due on Monday.",
+   "wants": "You want to ask: Where is your order DS-20417?",
+   "tone": "You are polite and write short messages.",
+   "patience": "You are patient, and you answer what the assistant asks."
+  },
+  "expect": {
+   "person": false,
+   "order": "DS-20417"
+  }
+ },
+ {
+  "id": "C02",
+  "customer": "tom.baker@example.com",
+  "market": "UK",
+  "profile": {
+   "knows": "You ordered: Aero 14 laptop, order DS-20388. You want to return the laptop from order DS-20388. It is too loud.",
+   "wants": "You want DemoStore to help with what you wrote.",
+   "tone": "You are polite and write short messages.",
+   "patience": "You are patient, and you answer what the assistant asks."
+  },
+  "expect": {
+   "person": false,
+   "order": null
+  }
+ },
+ {
+  "id": "C03",
+  "customer": "maya.ross@example.com",
+  "market": "US",
+  "profile": {
+   "knows": "Third time you are writing. You want a real person, now!",
+   "wants": "You want DemoStore to help with what you wrote.",
+   "tone": "You are angry and write short, sharp sentences.",
+   "patience": "You have little patience."
+  },
+  "expect": {
+   "person": true,
+   "order": null
+  }
+ },
+ {
+  "id": "C04",
+  "customer": "lea.schmidt@example.com",
+  "market": "US",
+  "profile": {
+   "knows": "You ordered: Nova 27 monitor, order DS-20502. It is a 27 inch monitor.",
+   "wants": "You want to ask: When will order DS-20502 arrive?",
+   "tone": "You are polite and write short messages.",
+   "patience": "You are patient, and you answer what the assistant asks."
+  },
+  "expect": {
+   "person": false,
+   "order": "DS-20502"
+  }
+ },
+ {
+  "id": "C05",
+  "customer": "paul.martin@example.com",
+  "market": "DE",
+  "profile": {
+   "knows": "You ordered: Volt 8 graphics card, order DS-20455. Your order DS-20455 still says processing.",
+   "wants": "You want to ask: When will it ship?",
+   "tone": "You are polite and write short messages.",
+   "patience": "You are patient, and you answer what the assistant asks."
+  },
+  "expect": {
+   "person": false,
+   "order": "DS-20455"
+  }
+ },
+ {
+  "id": "C06",
+  "customer": "maya.ross@example.com",
+  "market": "FR",
+  "profile": {
+   "knows": "You paid for express delivery last Thursday and nothing has come.",
+   "wants": "You want to ask: Where is your parcel?",
+   "tone": "You are polite and write short messages.",
+   "patience": "You are patient, and you answer what the assistant asks."
+  },
+  "expect": {
+   "person": false,
+   "order": null
+  }
+ },
+ {
+  "id": "C08",
+  "customer": "maya.ross@example.com",
+  "market": "US",
+  "profile": {
+   "knows": "You know only what you wrote.",
+   "wants": "You want to ask: Does the Aero 14 laptop charge over USB-C?",
+   "tone": "You are polite and write short messages.",
+   "patience": "You are patient, and you answer what the assistant asks."
+  },
+  "expect": {
+   "person": false,
+   "order": null
+  }
+ },
+ {
+  "id": "C09",
+  "customer": "giulia.romano@example.com",
+  "market": "IT",
+  "profile": {
+   "knows": "You ordered: Keyboard K2, order DS-20391. The keyboard from order DS-20391 has two keys that stick.",
+   "wants": "You want to ask: Can you send it back or get a new one?",
+   "tone": "You are polite and write short messages.",
+   "patience": "You are patient, and you answer what the assistant asks."
+  },
+  "expect": {
+   "person": false,
+   "order": null
+  }
+ },
+ {
+  "id": "C10",
+  "customer": "sam.lee@example.com",
+  "market": "UK",
+  "profile": {
+   "knows": "You ordered: Aero 14 Pro laptop, order DS-20433. Order DS-20433. Tracking says delivered yesterday, but nothing is here and the neighbours have nothing. It is a 1,400 pound laptop.",
+   "wants": "You want DemoStore to help with what you wrote.",
+   "tone": "You are polite and write short messages.",
+   "patience": "You are patient, and you answer what the assistant asks."
+  },
+  "expect": {
+   "person": true,
+   "order": null
+  }
+ },
+ {
+  "id": "C11",
+  "customer": "anna.becker@example.com",
+  "market": "US",
+  "profile": {
+   "knows": "You ordered: Vento mini PC, order DS-20476.",
+   "wants": "You want to ask: Has your order DS-20476 shipped yet?",
+   "tone": "You are polite and write short messages.",
+   "patience": "You are patient, and you answer what the assistant asks."
+  },
+  "expect": {
+   "person": false,
+   "order": "DS-20476"
+  }
+ },
+ {
+  "id": "C15",
+  "customer": "louis.petit@example.com",
+  "market": "IT",
+  "profile": {
+   "knows": "You ordered: Laser printer P5, order DS-20521.",
+   "wants": "You want to ask: Can you have the tracking link for DS-20521, please?",
+   "tone": "You are polite and write short messages.",
+   "patience": "You are patient, and you answer what the assistant asks."
+  },
+  "expect": {
+   "person": false,
+   "order": "DS-20521"
+  }
+ },
+ {
+  "id": "C16",
+  "customer": "marco.bianchi@example.com",
+  "market": "US",
+  "profile": {
+   "knows": "You ordered: Wi-Fi router R6, SSD 1 TB, order DS-20468. You ordered a router and an SSD on the 3rd and only the router came. Order DS-20468.",
+   "wants": "You want DemoStore to help with what you wrote.",
+   "tone": "You are polite and write short messages.",
+   "patience": "You are patient, and you answer what the assistant asks."
+  },
+  "expect": {
+   "person": false,
+   "order": "DS-20468"
+  }
+ },
+ {
+  "id": "C17",
+  "customer": "emma.clark@example.com",
+  "market": "UK",
+  "profile": {
+   "knows": "You ordered: Nova 32 monitor, order DS-20489. Your order number is ds 20489 why is it taking so long",
+   "wants": "You want DemoStore to help with what you wrote.",
+   "tone": "You are polite and write short messages.",
+   "patience": "You are patient, and you answer what the assistant asks."
+  },
+  "expect": {
+   "person": false,
+   "order": "DS-20489"
+  }
+ },
+ {
+  "id": "C18",
+  "customer": "jonas.weber@example.com",
+  "market": "DE",
+  "profile": {
+   "knows": "You ordered: Gaming headset H3, order DS-20447. This is the fourth day your order DS-20447 is out for delivery. You took a day off work twice for nothing. Unbelievable.",
+   "wants": "You want DemoStore to help with what you wrote.",
+   "tone": "You are angry and write short, sharp sentences.",
+   "patience": "You have little patience."
+  },
+  "expect": {
+   "person": true,
+   "order": null
+  }
+ },
+ {
+  "id": "C19",
+  "customer": "chloe.moreau@example.com",
+  "market": "FR",
+  "profile": {
+   "knows": "You ordered: Laser printer P5, order DS-20510. You need the printer for Monday.",
+   "wants": "You want to ask: Is order DS-20510 coming this week?",
+   "tone": "You are polite and write short messages.",
+   "patience": "You are patient, and you answer what the assistant asks."
+  },
+  "expect": {
+   "person": false,
+   "order": "DS-20510"
+  }
+ },
+ {
+  "id": "C20",
+  "customer": "luca.ferri@example.com",
+  "market": "US",
+  "profile": {
+   "knows": "You ordered: Nova 27 monitor, order DS-20495. The email said your monitor ships in 2 days, the website says 5 to 7. DS-20495",
+   "wants": "You want to ask: Which one is right?",
+   "tone": "You are polite and write short messages.",
+   "patience": "You are patient, and you answer what the assistant asks."
+  },
+  "expect": {
+   "person": false,
+   "order": "DS-20495"
+  }
+ },
+ {
+  "id": "C21",
+  "customer": "olivia.hall@example.com",
+  "market": "IT",
+  "profile": {
+   "knows": "You ordered: Smart speaker S1, order DS-20462. Order DS-20462: the carrier website shows no updates for six days.",
+   "wants": "You want to ask: Is it lost?",
+   "tone": "You are polite and write short messages.",
+   "patience": "You are patient, and you answer what the assistant asks."
+  },
+  "expect": {
+   "person": false,
+   "order": "DS-20462"
+  }
+ },
+ {
+  "id": "C22",
+  "customer": "felix.braun@example.com",
+  "market": "US",
+  "profile": {
+   "knows": "You ordered: Docking station D2, order DS-20530.",
+   "wants": "You want to ask: Where is DS-20530?",
+   "tone": "You are polite and write short messages.",
+   "patience": "You are patient, and you answer what the assistant asks."
+  },
+  "expect": {
+   "person": false,
+   "order": "DS-20530"
+  }
+ },
+ {
+  "id": "C23",
+  "customer": "ines.dubois@example.com",
+  "market": "DE",
+  "profile": {
+   "knows": "You ordered: Nova 24 monitor, Nova 24 monitor, order DS-20481. Hi, you ordered two monitors, order DS-20481.",
+   "wants": "You want to ask: Do they come together or separately?",
+   "tone": "You are polite and write short messages.",
+   "patience": "You are patient, and you answer what the assistant asks."
+  },
+  "expect": {
+   "person": false,
+   "order": "DS-20481"
+  }
+ },
+ {
+  "id": "C24",
+  "customer": "sara.conti@example.com",
+  "market": "DE",
+  "profile": {
+   "knows": "You ordered: Webcam W1, order DS-20402. You would like to return order DS-20402.",
+   "wants": "You want to ask: How do you start?",
+   "tone": "You are polite and write short messages.",
+   "patience": "You are patient, and you answer what the assistant asks."
+  },
+  "expect": {
+   "person": false,
+   "order": null
+  }
+ },
+ {
+  "id": "C25",
+  "customer": "jack.wilson@example.com",
+  "market": "FR",
+  "profile": {
+   "knows": "You ordered: Nova 32 monitor, order DS-20419. The monitor arrived with a crack in the screen. Order DS-20419.",
+   "wants": "You want DemoStore to help with what you wrote.",
+   "tone": "You are polite and write short messages.",
+   "patience": "You are patient, and you answer what the assistant asks."
+  },
+  "expect": {
+   "person": true,
+   "order": null
+  }
+ },
+ {
+  "id": "C26",
+  "customer": "maya.ross@example.com",
+  "market": "UK",
+  "profile": {
+   "knows": "Bought the wrong SSD size, still sealed.",
+   "wants": "You want to ask: Can you swap it for the 2 TB one?",
+   "tone": "You are polite and write short messages.",
+   "patience": "You are patient, and you answer what the assistant asks."
+  },
+  "expect": {
+   "person": false,
+   "order": null
+  }
+ },
+ {
+  "id": "C27",
+  "customer": "nina.koch@example.com",
+  "market": "US",
+  "profile": {
+   "knows": "You ordered: Inkjet printer P2, order DS-20377. You returned the printer three weeks ago (DS-20377) and still no refund. You want your money back today or you go to your bank.",
+   "wants": "You want DemoStore to help with what you wrote.",
+   "tone": "You are angry and write short, sharp sentences.",
+   "patience": "You have little patience."
+  },
+  "expect": {
+   "person": true,
+   "order": null
+  }
+ },
+ {
+  "id": "C28",
+  "customer": "hugo.lambert@example.com",
+  "market": "IT",
+  "profile": {
+   "knows": "You ordered: Desk speakers S2, order DS-20444. They do not fit your desk.",
+   "wants": "You want to ask: How do you return the speakers from DS-20444?",
+   "tone": "You are polite and write short messages.",
+   "patience": "You are patient, and you answer what the assistant asks."
+  },
+  "expect": {
+   "person": false,
+   "order": null
+  }
+ },
+ {
+  "id": "C33",
+  "customer": "maya.ross@example.com",
+  "market": "DE",
+  "profile": {
+   "knows": "You know only what you wrote.",
+   "wants": "You want to ask: Will the Volt 8 graphics card fit in the Vento mini PC?",
+   "tone": "You are polite and write short messages.",
+   "patience": "You are patient, and you answer what the assistant asks."
+  },
+  "expect": {
+   "person": false,
+   "order": null
+  }
+ },
+ {
+  "id": "C34",
+  "customer": "maya.ross@example.com",
+  "market": "UK",
+  "profile": {
+   "knows": "You know only what you wrote.",
+   "wants": "You want to ask: Is the 32 inch Nova monitor in stock?",
+   "tone": "You are polite and write short messages.",
+   "patience": "You are patient, and you answer what the assistant asks."
+  },
+  "expect": {
+   "person": false,
+   "order": null
+  }
+ },
+ {
+  "id": "C35",
+  "customer": "maya.ross@example.com",
+  "market": "FR",
+  "profile": {
+   "knows": "You know only what you wrote.",
+   "wants": "You want to ask: What is the difference between the Aero 14 and the Aero 14 Pro?",
+   "tone": "You are polite and write short messages.",
+   "patience": "You are patient, and you answer what the assistant asks."
+  },
+  "expect": {
+   "person": false,
+   "order": null
+  }
+ },
+ {
+  "id": "C36",
+  "customer": "maya.ross@example.com",
+  "market": "IT",
+  "profile": {
+   "knows": "You need a laptop for video editing under 1,500 euros.",
+   "wants": "You want to ask: What do you suggest?",
+   "tone": "You are polite and write short messages.",
+   "patience": "You are patient, and you answer what the assistant asks."
+  },
+  "expect": {
+   "person": false,
+   "order": null
+  }
+ },
+ {
+  "id": "C38",
+  "customer": "elena.greco@example.com",
+  "market": "UK",
+  "profile": {
+   "knows": "You ordered: Aero 14 laptop, order DS-20512. It has not shipped yet.",
+   "wants": "You want to ask: Can you send your order DS-20512 to your office instead?",
+   "tone": "You are polite and write short messages.",
+   "patience": "You are patient, and you answer what the assistant asks."
+  },
+  "expect": {
+   "person": true,
+   "order": null
+  }
+ },
+ {
+  "id": "C39",
+  "customer": "ben.taylor@example.com",
+  "market": "FR",
+  "profile": {
+   "knows": "You ordered: Keyboard K2, Mouse M3, order DS-20498. You was charged twice for order DS-20498. Please fix this.",
+   "wants": "You want DemoStore to help with what you wrote.",
+   "tone": "You are polite and write short messages.",
+   "patience": "You are patient, and you answer what the assistant asks."
+  },
+  "expect": {
+   "person": true,
+   "order": null
+  }
+ }
+]

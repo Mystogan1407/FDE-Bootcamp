@@ -26,9 +26,10 @@ jobs:
           cache: pip
           cache-dependency-path: requirements*.txt
       - run: pip install -r requirements.txt
-      # the labs in sandbox/ and the build folders under builds/ are not the product (as in .pre-commit-config.yaml)
-      - run: ruff check . --extend-exclude sandbox --extend-exclude builds
-      - run: git ls-files '*.py' ':!:sandbox' ':!:builds' | xargs mypy
+      # the labs in sandbox/ and offline-labs/ and the build folders under builds/ are not the product (as in
+      # .pre-commit-config.yaml)
+      - run: ruff check . --extend-exclude sandbox --extend-exclude builds --extend-exclude offline-labs
+      - run: git ls-files '*.py' ':!:sandbox' ':!:builds' ':!:offline-labs' | xargs mypy
       - run: python -m pytest -q -m "not live"
 
   widget:
