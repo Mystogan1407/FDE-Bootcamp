@@ -53,4 +53,4 @@ jobs:
     needs: [python, widget]
     uses: ./.github/workflows/eval.yml
     secrets:
-      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}

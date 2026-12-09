@@ -5,7 +5,7 @@ step by step. Each day of the course starts from a tag, so you can always catch 
 
     git checkout c1-d4-start
 
-Put your Claude API key into `.env` (copy `.env.example`). Never commit `.env`.
+Put your NVIDIA NIM API key (free, from build.nvidia.com, starts with `nvapi-`) into `.env` (copy `.env.example`). Never commit `.env`.
 
 New to the course? Start with [For learners](#for-learners) at the end of this file. No API key? The labs in
 [`offline-labs/`](offline-labs/) run offline in Jupyter.
@@ -131,7 +131,7 @@ A merge to `main` runs `.github/workflows/deploy.yml`. It builds both images and
 Amazon ECR, makes sure the one server runs (an EC2 instance tagged `project=fde-course`, found, started or created), and on the
 server starts DemoStore's systems and then our services with the images of that commit. The last step sends one real chat
 through the widget and checks that the shadow worker runs; the workflow is red when that fails. GitHub gets into AWS without a
-key (OpenID Connect, only for `main`); the Anthropic key is read from SSM on the server and is never in an image, in GitHub or
+key (OpenID Connect, only for `main`); the model key is read from SSM on the server and is never in an image, in GitHub or
 in a log. No port is open to the internet and there is no SSH: commands go through SSM.
 
 - **Rollback:** Actions, `deploy`, Run workflow, `commit` = the full sha of an older commit. The images are not rebuilt; they
@@ -176,7 +176,7 @@ a branch with no pull request runs nothing.
 **The eval passes only at our goal:** at least 36 of the 40 right actions, no conversation that needs a person staying with the
 assistant, and no draft written (the replay writes nothing: drafts, tasks and traces go to fakes). On a runner the clock is pinned
 to `2026-10-22T05:00Z` (`DEMOSTORE_NOW`), because the sandbox's carrier files are from that week; with it unset the code reads the
-wall clock. The key `ANTHROPIC_API_KEY` is a repository secret handed to the one step that calls Claude, so it is never in a log,
+wall clock. The key `NVIDIA_API_KEY` is a repository secret handed to the one step that calls the model, so it is never in a log,
 and a pull request from a fork gets none: its eval fails at once and a maintainer runs it from a branch in this repository.
 
 **When a check is red:**
@@ -203,7 +203,7 @@ Jupyter notebooks that need no API key and no Docker: a simulator stands in for 
 ### Setup
 
 **Path A - GitHub Codespaces (nothing to install on your computer).** Open this repository on GitHub, then Code,
-Codespaces, Create codespace. Before that, add your Claude API key as a Codespaces secret named `ANTHROPIC_API_KEY`
+Codespaces, Create codespace. Before that, add your NVIDIA NIM API key as a Codespaces secret named `NVIDIA_API_KEY`
 (GitHub Settings, Codespaces, Secrets) and give it access to this repository. The environment installs everything and
 starts the systems; then run:
 

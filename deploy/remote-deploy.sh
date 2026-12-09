@@ -46,11 +46,11 @@ for _ in $(seq 1 60); do
 done
 docker compose -f sandbox/systems/compose.yaml exec -T ourdb pg_isready -h 127.0.0.1 -U demostore -d product
 
-# 4. the Anthropic key: SSM -> a shell variable -> compose passes it by name. Never printed, never in a file.
+# 4. the model key (NVIDIA NIM; the SSM parameter keeps its old name): SSM -> a shell variable -> compose passes it by name. Never printed, never in a file.
 set +x
-ANTHROPIC_API_KEY="$(aws ssm get-parameter --name /fde-course/anthropic-api-key --with-decryption \
+NVIDIA_API_KEY="$(aws ssm get-parameter --name /fde-course/anthropic-api-key --with-decryption \
   --query Parameter.Value --output text --region "$REGION")"
-export ANTHROPIC_API_KEY
+export NVIDIA_API_KEY
 
 # 5. the jobs create the tables and fill the store; all are safe to run again
 "${COMPOSE[@]}" run --rm jobs python pipeline.py
@@ -59,5 +59,5 @@ export ANTHROPIC_API_KEY
 
 # 6. the pilot and the shadow worker
 "${COMPOSE[@]}" up -d --remove-orphans
-unset ANTHROPIC_API_KEY
+unset NVIDIA_API_KEY
 echo "deployed $SHA"
