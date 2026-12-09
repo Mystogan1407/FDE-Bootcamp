@@ -1,7 +1,7 @@
 # The deploy (docs/plan-deploy.md): a push to main builds both images, makes sure the server exists and is reachable, and
 # deploys that commit over SSM. By hand: `commit` = a full sha to roll back (or forward) to - the images are not rebuilt, they
 # must already be in ECR; `report` = print the shadow report and change nothing.
-# No secret: the AWS role comes from OIDC (the repository VARIABLE AWS_DEPLOY_ROLE_ARN), the Anthropic key is read from SSM
+# No secret: the AWS role comes from OIDC (the repository VARIABLE AWS_DEPLOY_ROLE_ARN), the model key is read from SSM
 # by remote-deploy.sh on the server and never reaches GitHub or this log. No port is opened and there is no SSH.
 name: deploy
 

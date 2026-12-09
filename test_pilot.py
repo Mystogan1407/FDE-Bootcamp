@@ -3,11 +3,18 @@ from datetime import UTC, datetime, timedelta
 
 import pytest
 
+import llm
 import pilot
 from shadow import FakeShadowStore
 
 T0 = datetime(2026, 10, 26, 9, 0, tzinfo=UTC)
 NOW = datetime(2026, 10, 28, 12, 0, tzinfo=UTC)
+
+
+@pytest.fixture(autouse=True)
+def priced_model(monkeypatch):
+    """The sums need a price; the real model is free (0), so these tests use a stand-in price of 2 and 10."""
+    monkeypatch.setitem(llm.PRICES, llm.MODEL, (2.0, 10.0))
 
 
 def chat(number, days=0, **extra):

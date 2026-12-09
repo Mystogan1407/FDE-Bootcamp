@@ -1,7 +1,6 @@
 """What the customer wants: the shape of the answer, and classify."""
 from typing import Literal
 
-from anthropic import transform_schema
 from pydantic import BaseModel
 
 from llm import MODEL, ask
@@ -18,7 +17,7 @@ class Intent(BaseModel):
     language: str
 
 
-SCHEMA = transform_schema(Intent)
+SCHEMA = Intent.model_json_schema()
 
 PROMPT = """You read one message from a DemoStore customer.
 First explain in one sentence what the customer wants.
@@ -31,7 +30,7 @@ Message: """
 
 
 def classify(message, model=MODEL, usage=None):
-    """Ask Claude what one customer message is about."""
+    """Ask the model what one customer message is about."""
     return ask(PROMPT + message, SCHEMA, model, usage)
 
 

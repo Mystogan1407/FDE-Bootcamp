@@ -12,11 +12,11 @@
   // Oracle Free, PostgreSQL, the stand-ins, Python and the embedding model fit in 8 GB; 4 cores make the first start
   // faster. A bigger machine uses your free Codespaces hours faster (see the README).
   "hostRequirements": { "cpus": 2, "memory": "8gb", "storage": "32gb" },
-  // Your Claude API key, stored by Codespaces as an encrypted secret and given to the container as an environment
+  // Your NVIDIA NIM API key, stored by Codespaces as an encrypted secret and given to the container as an environment
   // variable. It never goes into a file in this repository.
   "secrets": {
-    "ANTHROPIC_API_KEY": {
-      "description": "Your Claude API key (Claude Console, API keys). Set a monthly spend limit there first.",
+    "NVIDIA_API_KEY": {
+      "description": "Your NVIDIA NIM API key (build.nvidia.com, starts with nvapi-).",
       "documentationUrl": "https://docs.github.com/en/codespaces/managing-your-codespaces/managing-your-account-specific-secrets-for-github-codespaces"
     }
   },

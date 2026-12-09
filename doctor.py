@@ -1,6 +1,6 @@
 """Is everything ready for the course? Checks your environment and DemoStore's systems; it only reads, nothing is changed.
 
-    python doctor.py              everything, with one tiny call to Claude to check your key (a fraction of a cent)
+    python doctor.py              everything, with one tiny call to the model to check your key (a fraction of a cent)
     python doctor.py --no-call    everything except the call
 
 Settings come from the environment first, then from .env (the product) and sandbox/.env (the labs).
@@ -42,7 +42,7 @@ def tools():
     v = sys.version_info
     say(OK if v >= (3, 12) else BAD, "Python", f"{v.major}.{v.minor}.{v.micro}" + ("" if v >= (3, 12) else ", the course needs 3.12 or newer"))
     missing = []
-    for module in ["anthropic", "dotenv", "fastapi", "uvicorn", "httpx", "pytest", "oracledb", "psycopg", "paramiko",
+    for module in ["openai", "dotenv", "fastapi", "uvicorn", "httpx", "pytest", "oracledb", "psycopg", "paramiko",
                    "pandas", "fastembed", "pgvector", "ruff", "mypy", "pre_commit"]:
         try:
             importlib.import_module(module)
@@ -119,22 +119,21 @@ def systems(s):
 
 
 def key(s, call):
-    print("\nYour Claude API key")
-    value = s.get("ANTHROPIC_API_KEY", "")
+    print("\nYour NVIDIA NIM API key")
+    value = s.get("NVIDIA_API_KEY", "")
     if not value or "your-key-here" in value:
-        say(BAD, "ANTHROPIC_API_KEY", "not set: a Codespaces secret, or the line in .env (never commit .env)")
+        say(BAD, "NVIDIA_API_KEY", "not set: a Codespaces secret, or the line in .env (never commit .env)")
         return
-    say(OK, "ANTHROPIC_API_KEY", "set")
+    say(OK, "NVIDIA_API_KEY", "set")
     if not call:
         return
     try:
-        import anthropic
-        reply = anthropic.Anthropic(api_key=value).messages.create(
-            model="claude-haiku-5-5", max_tokens=5, messages=[{"role": "user", "content": "Say OK."}])
-        say(OK, "one call to Claude", f"answered, {reply.usage.input_tokens} + {reply.usage.output_tokens} tokens")
+        from llm import ask  # every model call goes through llm.py
+        usage = []
+        ask("Say OK.", usage=usage)
+        say(OK, "one call to the model", f"answered, {usage[0].input_tokens} + {usage[0].output_tokens} tokens")
     except Exception as e:  # noqa: BLE001
-        say(BAD, "one call to Claude", f"{type(e).__name__}: {str(e)[:120]}")
-    print("[ note ] Set a monthly spend limit for this key in the Claude Console (Settings, Limits) before the labs.")
+        say(BAD, "one call to the model", f"{type(e).__name__}: {str(e)[:120]}")
 
 
 if __name__ == "__main__":

@@ -8,7 +8,7 @@ name: eval
 on:
   workflow_call:
     secrets:
-      ANTHROPIC_API_KEY:
+      NVIDIA_API_KEY:
         required: false  # a pull request from a fork has none; the first step says so and fails
 
 permissions:
@@ -67,7 +67,7 @@ jobs:
       - name: Replay the 40 conversations
         shell: bash
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
         run: |
           status=0
           python replay.py --gate > replay.txt || status=$?

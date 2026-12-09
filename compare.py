@@ -5,12 +5,9 @@ from concurrent.futures import ThreadPoolExecutor
 
 from intent import classify
 
-MODELS = ["claude-opus-5-5", "claude-sonnet-5-5",
-          "claude-haiku-5-5"]
+MODELS = ["nvidia/nemotron-3.5-lightning-30b-a3b"]
 PRICES = {  # dollars per million tokens: input, output
-    "claude-opus-5-5": (4, 20),
-    "claude-sonnet-5-5": (2, 10),
-    "claude-haiku-5-5": (0.10, 0.50),
+    "nvidia/nemotron-3.5-lightning-30b-a3b": (0, 0),
 }
 
 with open("data/conversations.json") as f:

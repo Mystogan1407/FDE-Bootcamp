@@ -5,6 +5,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 from agent import answer
 from intent import classify
+from llm import MODEL
 from replay import owner
 from tools import delivery_status, find_order
 
@@ -14,7 +15,7 @@ with open("data/conversations.json") as f:
 
 def one_call(message, customer, usage):
     """Claude reads the message once; our code does the rest."""
-    fields = classify(message, "claude-haiku-5-5", usage)
+    fields = classify(message, MODEL, usage)
     if fields["needs_human"]:
         return "passed to a person"
     order = find_order(fields["order_number"], customer)
